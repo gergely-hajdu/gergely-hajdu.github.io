@@ -3,45 +3,74 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Behavioral economist at Masaryk University studying beliefs, choice, moral behavior, and inequality through experiments and theory.">
+  <meta name="description" content="Gergely Hajdu, behavioral economist at Masaryk University. Publications, working papers, and academic profile.">
   <title>Gergely Hajdu — Behavioral Economist</title>
+  <link rel="canonical" href="https://gergelyh.com/">
   <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
 </head>
-<body>
-<main>
-  <header class="site-header">
+<body data-page="home">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header" id="top">
     <div class="brand">
-      <a class="wordmark" href="#top" aria-label="Gergely Hajdu, home">Gergely Hajdu<span>.</span></a>
+      <a class="wordmark" href="./" aria-current="page">Gergely Hajdu<span aria-hidden="true">.</span></a>
       <button class="pronounce-name" type="button" data-lang="hu-HU" aria-label="Hear Gergely pronounced in Hungarian" title="Hear the Hungarian pronunciation of Gergely"><span aria-hidden="true">▶</span><span class="pronounce-label" aria-live="polite">Hear name</span></button>
     </div>
-    <nav aria-label="Main navigation">
-      <a href="#research">Research</a><a href="#publications">Publications</a><a href="#profile">Profile</a><a href="#personal">Personal</a>
-    </nav>
-    <div class="header-actions">
-      <a class="header-contact" href="mailto:gergely.hajdu@econ.muni.cz">Get in touch <span aria-hidden="true">↗</span></a>
-      <button class="copy-email" type="button" aria-label="Copy Gergely Hajdu's email address"><span aria-hidden="true">⧉</span><span aria-live="polite">Copy email</span></button>
-    </div>
-  </header>
-
-  <section class="hero" id="top">
-    <div class="hero-copy">
-      <p class="eyebrow">Behavioral economist · Masaryk University</p>
-      <h1>I study the forces that shape <em>economic behavior</em>—from individual beliefs to workplace inequality.</h1>
-      <p class="hero-intro">I am a behavioral economist using experiments, theory, and applied micro data to study belief formation, decision-making, moral behavior, and inequality. Across these settings, I ask how people interpret evidence when beliefs have personal or social consequences.</p>
-      <div class="hero-actions">
-        <a class="button primary" href="#research">Explore my research <span aria-hidden="true">↓</span></a>
-        <a class="button secondary" href="gergely-hajdu-cv.pdf">Download CV <span aria-hidden="true">↓</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+      Menu
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <div class="nav-links">
+        <a href="publications.html">Publications</a>
+        <a href="working-papers.html">Working papers</a>
+        <a href="research.html">Research projects</a>
+        <a href="profile.html">Profile</a>
+        <a href="personal.html">Personal</a>
       </div>
-      <dl class="hero-methods">
-        <div><dt>Fields</dt><dd>Behavioral · Experimental</dd></div>
-        <div><dt>Methods</dt><dd>Lab · Theory · Applied micro</dd></div>
-      </dl>
+      <div class="header-actions">
+        <a class="header-contact" href="mailto:gergely.hajdu@econ.muni.cz">Get in touch</a>
+        <button class="copy-email" type="button" aria-label="Copy Gergely Hajdu's email address"><span aria-hidden="true">⧉</span><span aria-live="polite">Copy email</span></button>
+      </div>
+    </nav>
+  </header>
+  <main id="content" tabindex="-1">
+  <section class="hero" aria-labelledby="home-title">
+    <div class="hero-identity">
+      <h1 id="home-title">Gergely Hajdu</h1>
+      <p class="hero-role">Postdoctoral researcher · Masaryk University</p>
     </div>
-    <div class="portrait-panel">
-      <div class="portrait-frame"><img src="gergely-hajdu.jpg" alt="Gergely Hajdu" width="372" height="371"></div>
-      <div class="portrait-note"><span>Currently in</span><strong>Brno, Czechia</strong></div>
+    <div class="hero-bio">
+      <p class="hero-intro">I use experiments, theory, and applied microdata to study how people form beliefs, make decisions, and respond to inequality.</p>
+      <p class="hero-credential"><strong>PhD in Economics, <em>summa cum laude</em></strong><br>Central European University · Supervisor: Botond Kőszegi</p>
+      <div class="hero-links">
+        <a class="hero-cv" href="gergely-hajdu-cv.pdf">Download CV</a>
+        <a class="text-link mobile-paper-link" href="working-papers.html">Working papers</a>
+      </div>
     </div>
+    <div class="portrait-panel"><img src="gergely-hajdu.jpg" alt="Gergely Hajdu" width="372" height="371"></div>
   </section>
+
+  <div class="paper-preview">
+    <section aria-labelledby="publication-preview-title">
+      <h2 id="publication-preview-title">Publications</h2>
+      <ul>
+        <li><a href="publications.html#finance-earnings">Rapid Earnings Growth in Finance Concentrates Top Earnings in a Few Large Cities</a><p><cite>Nature Cities</cite> · 2026</p></li>
+        <li><a href="publications.html#lengthy-waiting">Lengthy Waiting Corrupts, Especially When Unexpected</a><p><cite>Journal of Economic Behavior &amp; Organization</cite> · 2025</p></li>
+        <li><a href="publications.html#gender-pay-inequality">Within-job Gender Pay Inequality in 15 Countries</a><p><cite>Nature Human Behaviour</cite> · 2023</p></li>
+      </ul>
+      <a class="text-link" href="publications.html">All publications</a>
+    </section>
+    <section aria-labelledby="working-preview-title">
+      <h2 id="working-preview-title">Working papers</h2>
+      <ul>
+        <li><a href="working-papers.html#informed-choice">Informed Choice Increases Perceived Quality Gap</a><p>with Balázs Krusper</p></li>
+        <li><a href="working-papers.html#overconfidence">Overconfidence Due to a Self-reliance Dilemma</a><p>with Nikola Frollová</p></li>
+        <li><a href="working-papers.html#sticky-learning">Choice-induced Sticky Learning</a><p>with Balázs Krusper</p></li>
+      </ul>
+      <a class="text-link" href="working-papers.html">All working papers</a>
+    </section>
+  </div>
 
   <section class="news-strip" aria-labelledby="news-title">
     <h2 class="news-title" id="news-title">News</h2>
@@ -56,409 +85,11 @@
       </li>
     </ol>
   </section>
-
-  <section class="research-section" id="research">
-    <div class="section-heading research-heading">
-      <div><p class="eyebrow">Selected research</p><h2>From individual decisions to organizational inequality.</h2></div>
-      <p>My research connects belief formation, learning, moral behavior, and the organization of inequality using experiments, theory, and linked administrative data.</p>
-    </div>
-    <p class="flip-hint"><span aria-hidden="true">↻</span> Click a card to turn it over and read the abstract.</p>
-    <div class="work-grid">
-      <article class="work-card featured" data-flipped="false">
-        <div class="work-card-inner">
-          <div class="work-card-face work-card-front" id="summary-card-1">
-            <div class="card-topline"><span>01</span><span>Working paper · Under review</span></div>
-            <div><h3>Informed Choice Increases Perceived Quality Gap</h3><p class="coauthors">with <a class="author-link" href="https://sites.google.com/view/balazskrusper/" target="_blank" rel="noreferrer">Balázs Krusper</a></p></div>
-            <p class="finding">Choosing an option widens its perceived quality advantage—driven largely by newly pessimistic beliefs about the rejected alternative.</p>
-            <div class="work-card-actions"><button class="flip-card-toggle" type="button" aria-expanded="false" aria-controls="abstract-card-1">Read abstract <span aria-hidden="true">↻</span></button><a class="work-card-paper" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5609552" target="_blank" rel="noreferrer">Read the paper <span aria-hidden="true">↗</span></a></div>
-          </div>
-          <div class="work-card-face work-card-back" id="abstract-card-1" aria-hidden="true" inert>
-            <div class="card-topline"><span>01 · Abstract</span><span>Working paper</span></div>
-            <h3>Informed Choice Increases Perceived Quality Gap</h3>
-            <p class="card-abstract">We study in the lab how choosing one of two products affects beliefs about their qualities. In a between-subject design, we randomize both ownership mode—choice versus assignment—and whether a product appears favorable by pairing it with an objectively better or worse alternative. This allows us to estimate the causal effect of choice on the perceived quality gap while accounting for contrast effects. We find that choosing magnifies the belief gap between the owned and unowned alternative, driven almost entirely by newly formed pessimistic beliefs about rejected options. Prompting participants to focus on product qualities before choosing attenuates the effect, suggesting an important role for attention. The results help explain reduced switching and markups among near-identical products, and support active-choice policies over opt-out defaults.</p>
-            <div class="work-card-actions"><button class="flip-card-toggle" type="button" aria-expanded="true" aria-controls="summary-card-1">Back to summary <span aria-hidden="true">↶</span></button><a class="work-card-paper" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5609552" target="_blank" rel="noreferrer">Read the paper <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </div>
-      </article>
-      <article class="work-card" data-flipped="false">
-        <div class="work-card-inner">
-          <div class="work-card-face work-card-front" id="summary-card-2">
-            <div class="card-topline"><span>02</span><span>Working paper · Under review</span></div>
-            <div><h3>Overconfidence Due to a Self-reliance Dilemma</h3><p class="coauthors">with <a class="author-link" href="https://www.researchgate.net/profile/Nikola-Frollova" target="_blank" rel="noreferrer">Nikola Frollová</a></p></div>
-            <p class="finding">The decision to rely on oneself can itself distort beliefs about relative performance and create overconfidence.</p>
-            <div class="work-card-actions"><button class="flip-card-toggle" type="button" aria-expanded="false" aria-controls="abstract-card-2">Read abstract <span aria-hidden="true">↻</span></button><a class="work-card-paper" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4793536" target="_blank" rel="noreferrer">Read the paper <span aria-hidden="true">↗</span></a></div>
-          </div>
-          <div class="work-card-face work-card-back" id="abstract-card-2" aria-hidden="true" inert>
-            <div class="card-topline"><span>02 · Abstract</span><span>Working paper</span></div>
-            <h3>Overconfidence Due to a Self-reliance Dilemma</h3>
-            <p class="card-abstract">Overconfidence can arise—or be exacerbated—because of a decision problem itself. In organizational settings, delegation requires decision makers to choose whether an outcome depends on their own performance or another person’s. We test whether this self-reliance dilemma induces motivated reasoning about relative performance. Participants perform a real-effort task and later decide whether to be paid based on their own or another participant’s performance. We vary whether they learn about this decision before or after reporting beliefs. Learning about the dilemma first leads participants to report a smaller performance advantage for the counterpart and to believe incorrectly more often that they outperformed them. These belief distortions arise even though delegation itself is unaffected.</p>
-            <div class="work-card-actions"><button class="flip-card-toggle" type="button" aria-expanded="true" aria-controls="summary-card-2">Back to summary <span aria-hidden="true">↶</span></button><a class="work-card-paper" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4793536" target="_blank" rel="noreferrer">Read the paper <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </div>
-      </article>
-      <article class="work-card" data-flipped="false">
-        <div class="work-card-inner">
-          <div class="work-card-face work-card-front" id="summary-card-3">
-            <div class="card-topline"><span>03</span><span>Journal of Economic Behavior &amp; Organization · 2025</span></div>
-            <div><h3>Lengthy Waiting Corrupts, Especially When Unexpected</h3><p class="coauthors">with <a class="author-link" href="https://sites.google.com/view/lindadezso/home" target="_blank" rel="noreferrer">Linda Dezső</a> and <a class="author-link" href="https://scholar.google.co.il/citations?user=Laq2Cd4AAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Yossef Tobol</a></p></div>
-            <p class="finding">Waiting longer increases dishonest behavior, with an especially strong response when the delay is unexpected.</p>
-            <div class="work-card-actions"><button class="flip-card-toggle" type="button" aria-expanded="false" aria-controls="abstract-card-3">Read abstract <span aria-hidden="true">↻</span></button><a class="work-card-paper" href="https://www.sciencedirect.com/science/article/pii/S0167268125000599?via%3Dihub" target="_blank" rel="noreferrer">Read the paper <span aria-hidden="true">↗</span></a></div>
-          </div>
-          <div class="work-card-face work-card-back" id="abstract-card-3" aria-hidden="true" inert>
-            <div class="card-topline"><span>03 · Abstract</span><span>Published article</span></div>
-            <h3>Lengthy Waiting Corrupts, Especially When Unexpected</h3>
-            <p class="card-abstract">Results of two studies demonstrate that long and unexpected waits adversely shape moral behavior. In Study 1, passengers who had just joined the check-in line at Ben Gurion Airport estimated their wait; after checking in, they privately rolled a die and reported an outcome, with higher reports yielding higher earnings. Wait duration was positively associated with lying. Study 2 experimentally varied both wait length and whether that duration was known in advance. Long waits caused more lying than short waits, and average lying was highest after long, unexpected waits. The findings suggest that people may seek compensation for long and unexpected waits by relaxing their morals in the monetary domain.</p>
-            <div class="work-card-actions"><button class="flip-card-toggle" type="button" aria-expanded="true" aria-controls="summary-card-3">Back to summary <span aria-hidden="true">↶</span></button><a class="work-card-paper" href="https://www.sciencedirect.com/science/article/pii/S0167268125000599?via%3Dihub" target="_blank" rel="noreferrer">Read the paper <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </div>
-      </article>
-      <article class="work-card" data-flipped="false">
-        <div class="work-card-inner">
-          <div class="work-card-face work-card-front" id="summary-card-4">
-            <div class="card-topline"><span>04</span><span>Working paper</span></div>
-            <div><h3>Choice-induced Sticky Learning</h3><p class="coauthors">with <a class="author-link" href="https://sites.google.com/view/balazskrusper/" target="_blank" rel="noreferrer">Balázs Krusper</a></p></div>
-            <p class="finding">After choosing, people respond less to new information about both chosen and rejected options—even when attention does not differ.</p>
-            <div class="work-card-actions"><button class="flip-card-toggle" type="button" aria-expanded="false" aria-controls="abstract-card-4">Read abstract <span aria-hidden="true">↻</span></button><a class="work-card-paper" href="https://research.wu.ac.at/ws/portalfiles/portal/46226538/WP349.pdf" target="_blank" rel="noreferrer">Read the paper <span aria-hidden="true">↗</span></a></div>
-          </div>
-          <div class="work-card-face work-card-back" id="abstract-card-4" aria-hidden="true" inert>
-            <div class="card-topline"><span>04 · Abstract</span><span>Working paper</span></div>
-            <h3>Choice-induced Sticky Learning</h3>
-            <p class="card-abstract">After purchasing a product, people receive new information about both chosen and rejected alternatives. We study whether choosing changes how this later information is processed. Participants learn about the fundamental quality of financial investments through repeated price changes; we compare people who chose investments themselves with people who received them exogenously. Learning is stickier after choice: participants react less to both good and bad news about owned and non-owned investments. The effect is not explained by greater attention to chosen investments. A structural model shows that learning after allocation is close to the Bayesian benchmark, while learning after choice is too sticky.</p>
-            <div class="work-card-actions"><button class="flip-card-toggle" type="button" aria-expanded="true" aria-controls="summary-card-4">Back to summary <span aria-hidden="true">↶</span></button><a class="work-card-paper" href="https://research.wu.ac.at/ws/portalfiles/portal/46226538/WP349.pdf" target="_blank" rel="noreferrer">Read the paper <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="research-library" id="papers">
-    <div class="library-intro">
-      <p class="eyebrow">Research library</p><h2>Research portfolio</h2>
-      <p>Browse working papers, active projects, and selected projects on hold. Open any title for details.</p>
-    </div>
-    <div class="paper-groups">
-      <section class="paper-group" aria-labelledby="working-papers-title">
-        <div class="group-heading"><h3 id="working-papers-title">Working papers</h3><span>04</span></div>
-        <div class="accordion-list">
-          <details class="paper-accordion" open>
-            <summary><span class="paper-index">01</span><span class="paper-summary-main"><small>Under review</small><strong>Informed Choice Increases Perceived Quality Gap</strong><em>with <a class="author-link" href="https://sites.google.com/view/balazskrusper/" target="_blank" rel="noreferrer">Balázs Krusper</a></em></span><span class="accordion-icon" aria-hidden="true">+</span></summary>
-            <div class="abstract-panel"><p class="abstract-label">Abstract</p><p>We study in the lab how choosing one of two products affects beliefs about their qualities. In a between-subject design, we randomize both ownership mode—choice versus assignment—and whether a product appears favorable by pairing it with an objectively better or worse alternative. This allows us to estimate the causal effect of choice on the perceived quality gap while accounting for contrast effects. We find that choosing magnifies the belief gap between the owned and unowned alternative, driven almost entirely by newly formed pessimistic beliefs about rejected options. Prompting participants to focus on product qualities before choosing attenuates the effect, suggesting an important role for attention. The results help explain reduced switching and markups among near-identical products, and support active-choice policies over opt-out defaults.</p><div class="citation-actions"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5609552" target="_blank" rel="noreferrer">Open paper <span aria-hidden="true">↗</span></a><button class="bibtex-button" type="button" data-bib-id="bib-informed"><span aria-hidden="true">{ }</span><span aria-live="polite">Copy BibTeX</span></button></div></div>
-          </details>
-          <details class="paper-accordion">
-            <summary><span class="paper-index">02</span><span class="paper-summary-main"><small>Under review</small><strong>Overconfidence Due to a Self-reliance Dilemma</strong><em>with <a class="author-link" href="https://www.researchgate.net/profile/Nikola-Frollova" target="_blank" rel="noreferrer">Nikola Frollová</a></em></span><span class="accordion-icon" aria-hidden="true">+</span></summary>
-            <div class="abstract-panel"><p class="abstract-label">Abstract</p><p>Overconfidence can arise—or be exacerbated—because of a decision problem itself. In organizational settings, delegation requires decision makers to choose whether an outcome depends on their own performance or another person’s. We test whether this self-reliance dilemma induces motivated reasoning about relative performance. Participants perform a real-effort task and later decide whether to be paid based on their own or another participant’s performance. We vary whether they learn about this decision before or after reporting beliefs. Learning about the dilemma first leads participants to report a smaller performance advantage for the counterpart and to believe incorrectly more often that they outperformed them. These belief distortions arise even though delegation itself is unaffected.</p><div class="citation-actions"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4793536" target="_blank" rel="noreferrer">Open paper <span aria-hidden="true">↗</span></a><button class="bibtex-button" type="button" data-bib-id="bib-overconfidence"><span aria-hidden="true">{ }</span><span aria-live="polite">Copy BibTeX</span></button></div></div>
-          </details>
-          <details class="paper-accordion">
-            <summary><span class="paper-index">03</span><span class="paper-summary-main"><small>Working paper</small><strong>Choice-induced Sticky Learning</strong><em>with <a class="author-link" href="https://sites.google.com/view/balazskrusper/" target="_blank" rel="noreferrer">Balázs Krusper</a></em></span><span class="accordion-icon" aria-hidden="true">+</span></summary>
-            <div class="abstract-panel"><p class="abstract-label">Abstract</p><p>After purchasing a product, people receive new information about both chosen and rejected alternatives. We study whether choosing changes how this later information is processed. Participants learn about the fundamental quality of financial investments through repeated price changes; we compare people who chose investments themselves with people who received them exogenously. Learning is stickier after choice: participants react less to both good and bad news about owned and non-owned investments. The effect is not explained by greater attention to chosen investments. A structural model shows that learning after allocation is close to the Bayesian benchmark, while learning after choice is too sticky.</p><div class="citation-actions"><a href="https://research.wu.ac.at/ws/portalfiles/portal/46226538/WP349.pdf" target="_blank" rel="noreferrer">Open paper <span aria-hidden="true">↗</span></a><button class="bibtex-button" type="button" data-bib-id="bib-sticky"><span aria-hidden="true">{ }</span><span aria-live="polite">Copy BibTeX</span></button></div></div>
-          </details>
-          <details class="paper-accordion">
-            <summary><span class="paper-index">04</span><span class="paper-summary-main"><small>Single-authored working paper</small><strong>Excusing Beliefs about Third-party Success</strong></span><span class="accordion-icon" aria-hidden="true">+</span></summary>
-            <div class="abstract-panel"><p class="abstract-label">Abstract</p><p>I investigate whether people distort beliefs about third parties—such as the ability of scientists to offset one’s environmental impact—to excuse self-interested behavior. In a laboratory experiment, participants choose how much money to take. Whether this money is taken from passive participants depends on a third party’s success in solving a riddle. Treatments differ only in whether success or failure makes the choice harmful to others. Beliefs about third-party success are 13 percentage points higher when failure makes the choice harmful. With monetary incentives for correct beliefs, the gap falls to 6 percentage points and is statistically insignificant. The results suggest that people use beliefs about third-party success as excuses.</p><div class="citation-actions"><a href="https://research.wu.ac.at/ws/portalfiles/portal/62095607/WP362.pdf" target="_blank" rel="noreferrer">Open paper <span aria-hidden="true">↗</span></a><button class="bibtex-button" type="button" data-bib-id="bib-excusing"><span aria-hidden="true">{ }</span><span aria-live="polite">Copy BibTeX</span></button></div></div>
-          </details>
-        </div>
-      </section>
-
-      <section class="paper-group" aria-labelledby="wip-title">
-        <div class="group-heading"><h3 id="wip-title">Work in progress</h3><span>05</span></div>
-        <div class="accordion-list">
-          <details class="paper-accordion">
-            <summary><span class="paper-index">01</span><span class="paper-summary-main"><small>Methodological experiment · Under review</small><strong>Carry-over Effects in the Within-subject Spectator Task</strong><em>with <a class="author-link" href="https://sites.google.com/view/lindadezso/home" target="_blank" rel="noreferrer">Linda Dezső</a>, <a class="author-link" href="https://sites.google.com/view/valeriia-chukaeva/" target="_blank" rel="noreferrer">Valeriia Chukaeva</a>, and <a class="author-link" href="https://sites.google.com/view/antalertl" target="_blank" rel="noreferrer">Antal Ertl</a></em></span><span class="accordion-icon" aria-hidden="true">+</span></summary>
-            <div class="abstract-panel"><p class="abstract-label">Project summary</p><p>This methodological experiment tests whether repeated redistribution decisions within a spectator task create carry-over effects: whether exposure to merit- or luck-based inequality in an earlier decision influences redistribution choices in a later one.</p></div>
-          </details>
-          <details class="paper-accordion">
-            <summary><span class="paper-index">02</span><span class="paper-summary-main"><small>Work in progress</small><strong>Internal Belief Constructs and Motivated Information Acquisition</strong><em>with <a class="author-link" href="https://www.kathleen-ngangoue.com/" target="_blank" rel="noreferrer">Kathleen Ngangoue</a>, <a class="author-link" href="https://www.keyuwu.com/" target="_blank" rel="noreferrer">Keyu Wu</a>, and <a class="author-link" href="https://research.rug.nl/en/persons/yan-xu/" target="_blank" rel="noreferrer">Yan Xu</a></em></span><span class="accordion-icon" aria-hidden="true">+</span></summary>
-            <div class="abstract-panel"><p class="abstract-label">Project summary</p><p>This project studies how people’s internal representations of uncertain states shape which information they acquire, particularly when some interpretations are more psychologically attractive than others.</p></div>
-          </details>
-          <details class="paper-accordion">
-            <summary><span class="paper-index">03</span><span class="paper-summary-main"><small>Work in progress</small><strong>Sinners and Saints: How Narratives Affect Moral Behaviour</strong><em>with <a class="author-link" href="https://sites.google.com/view/danmcgee/home" target="_blank" rel="noreferrer">Dan McGee</a></em></span><span class="accordion-icon" aria-hidden="true">+</span></summary>
-            <div class="abstract-panel"><p class="abstract-label">Project summary</p><p>Choices are informative about moral character, but people interpret them within narratives about others’ conduct. We model agents who care about self-image and can choose beliefs about others within the limits of plausibility. In a hypothesis-testing equilibrium, agents can hold self-serving beliefs when those beliefs remain rationalizable and sufficiently plausible. Limited information can therefore let people excuse selfish behavior or acclaim moral behavior, while full information restores accurate beliefs. The model also shows that greater visibility can reduce aggregate morality when saints are praised, but improve it when sinners are punished.</p></div>
-          </details>
-          <details class="paper-accordion">
-            <summary><span class="paper-index">04</span><span class="paper-summary-main"><small>Work in progress</small><strong>Image Concerns and Voting Order in Group Decisions</strong><em>with <a class="author-link" href="https://www.gabornyeki.com/" target="_blank" rel="noreferrer">Gábor Nyéki</a></em></span><span class="accordion-icon" aria-hidden="true">+</span></summary>
-            <div class="abstract-panel"><p class="abstract-label">Project summary</p><p>We study sequential public voting when group members care about appearing similar to others. In a three-member binary decision, one member may vote against her private preference to manage her social image. When population types are close to evenly split, this member is more likely to vote against her type when voting second than first. The ranking can reverse when one type is overwhelmingly common. These image concerns can make majority rule fail to select the option preferred by a majority and can make simultaneous voting worse than sequential voting.</p></div>
-          </details>
-          <details class="paper-accordion">
-            <summary><span class="paper-index">05</span><span class="paper-summary-main"><small>Draft available</small><strong>The Effect of Managers’ Health Shocks on Employment Practices</strong><em>with <a class="author-link" href="https://www.linkedin.com/in/kinga-marczell-31551285/" target="_blank" rel="noreferrer">Kinga Marczell</a></em></span><span class="accordion-icon" aria-hidden="true">+</span></summary>
-            <div class="abstract-panel"><p class="abstract-label">Project summary</p><p>Using Hungarian linked employer–employee panel data and an event-study design combined with matching, we examine how managers’ illness episodes affect their employee pool. Employee separation rises by 8% after a manager’s health shock, driven mainly by dismissals rather than voluntary departures. Because the total number of employees does not change significantly, the pattern points to restructuring rather than downsizing. The findings reveal a consequential channel through which managers’ personal experiences can reshape workplace outcomes.</p><a href="https://www.dropbox.com/s/sxm6xaug2njuz3z/Hajdu_Marczell.pdf?dl=0" target="_blank" rel="noreferrer">Open draft <span aria-hidden="true">↗</span></a></div>
-          </details>
-        </div>
-      </section>
-
-      <section class="paper-group" aria-labelledby="on-hold-title">
-        <div class="group-heading"><h3 id="on-hold-title">Projects on hold</h3><span>01</span></div>
-        <div class="accordion-list">
-          <details class="paper-accordion">
-            <summary><span class="paper-index">01</span><span class="paper-summary-main"><small>Project on hold · Draft available on request</small><strong>Effects of a Role Model Intervention on Students’ Aspirations, Motivation and Education Choices</strong><em>with <a class="author-link" href="https://sites.google.com/view/simonehaeckl" target="_blank" rel="noreferrer">Simone Haeckl</a> and <a class="author-link" href="https://sites.google.com/view/zsuzsanna-vadle/home/" target="_blank" rel="noreferrer">Zsuzsanna Vadle</a></em></span><span class="accordion-icon" aria-hidden="true">+</span></summary>
-            <div class="abstract-panel"><p class="abstract-label">Project note</p><p>This registered school-based randomized controlled trial investigates whether a role-model intervention can affect students’ aspirations, motivation, and education choices. The draft is available on request.</p><a href="https://doi.org/10.1257/rct.10497-2.0" target="_blank" rel="noreferrer">View AEA RCT Registry <span aria-hidden="true">↗</span></a></div>
-          </details>
-        </div>
-      </section>
-    </div>
-  </section>
-
-  <section class="journal-strip" aria-label="Published in"><span>Published in</span><strong>Nature Cities</strong><i></i><strong>JEBO</strong><i></i><strong>American Journal of Sociology</strong><i></i><strong>Nature Human Behaviour</strong><i></i><strong>PNAS</strong></section>
-
-  <section class="publications-section" id="publications">
-    <div class="section-heading light-heading"><div><p class="eyebrow">Publications</p><h2>Peer-reviewed work</h2></div><p>Behavioral experiments and large-scale comparative evidence on organizations and inequality.</p></div>
-    <p class="publication-help">Open a publication to read its abstract or copy a complete BibTeX record.</p>
-    <div class="publication-list accordion-list">
-      <details class="paper-accordion publication-accordion">
-        <summary><span class="pub-year">2026</span><span class="paper-summary-main"><strong>Rapid Earnings Growth in Finance Concentrates Top Earnings in a Few Large Cities</strong><em>with <a class="author-link" href="https://inequality.umich.edu/affiliate/nils-neumann/" target="_blank" rel="noreferrer">Nils Neumann</a> and <a class="author-link" href="https://www.nature.com/articles/s44284-026-00407-1" target="_blank" rel="noreferrer">the full author team</a> · Nature Cities · Volume 3 · 447–457</em></span><span class="accordion-icon" aria-hidden="true">+</span></summary>
-        <div class="abstract-panel publication-abstract"><p class="abstract-label">Abstract</p><p>Since the 1980s, disproportionate top-earnings growth in large cities has renewed the spatial concentration of top earnings across the global north. We show that earnings growth in finance has concentrated top earnings in the small number of cities where financial-market jobs cluster. Using linked employer–employee administrative data for ten countries from 1989 to 2019, we find that the pattern extends beyond major global cities to smaller financial centres. Comparisons with similar domestic cities show that this contribution is not simply a byproduct of city size or urban growth, highlighting the role of sectoral specialization and the labour markets within those sectors.</p><div class="citation-actions"><a href="https://www.nature.com/articles/s44284-026-00407-1" target="_blank" rel="noreferrer">Open article <span aria-hidden="true">↗</span></a><button class="bibtex-button" type="button" data-bib-id="bib-finance"><span aria-hidden="true">{ }</span><span aria-live="polite">Copy BibTeX</span></button></div></div>
-      </details>
-      <details class="paper-accordion publication-accordion">
-        <summary><span class="pub-year">2025</span><span class="paper-summary-main"><strong>Lengthy Waiting Corrupts, Especially When Unexpected</strong><em>with <a class="author-link" href="https://sites.google.com/view/lindadezso/home" target="_blank" rel="noreferrer">Linda Dezső</a> and <a class="author-link" href="https://scholar.google.co.il/citations?user=Laq2Cd4AAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Yossef Tobol</a> · Journal of Economic Behavior &amp; Organization · Volume 232 · Article 106939</em></span><span class="accordion-icon" aria-hidden="true">+</span></summary>
-        <div class="abstract-panel publication-abstract"><p class="abstract-label">Abstract</p><p>Results of two studies demonstrate that long and unexpected waits adversely shape moral behavior. In Study 1, passengers who had just joined the check-in line at Ben Gurion Airport estimated their wait; after checking in, they privately rolled a die and reported an outcome, with higher reports yielding higher earnings. Wait duration was positively associated with lying. Study 2 experimentally varied both wait length and whether that duration was known in advance. Long waits caused more lying than short waits, and average lying was highest after long, unexpected waits. The findings suggest that people may seek compensation for long and unexpected waits by relaxing their morals in the monetary domain.</p><div class="citation-actions"><a href="https://www.sciencedirect.com/science/article/pii/S0167268125000599?via%3Dihub" target="_blank" rel="noreferrer">Open article <span aria-hidden="true">↗</span></a><button class="bibtex-button" type="button" data-bib-id="bib-waiting"><span aria-hidden="true">{ }</span><span aria-live="polite">Copy BibTeX</span></button></div></div>
-      </details>
-      <details class="paper-accordion publication-accordion">
-        <summary><span class="pub-year">2024</span><span class="paper-summary-main"><strong>The Great Separation: Top Earner Segregation at Work in Advanced Capitalist Economies</strong><em>with <a class="author-link" href="http://olivier.godechot.free.fr/" target="_blank" rel="noreferrer">Olivier Godechot</a> and <a class="author-link" href="https://research.wu.ac.at/en/publications/the-great-separation-top-earner-segregation-at-work-in-advanced-c" target="_blank" rel="noreferrer">the full author team</a> · American Journal of Sociology · Volume 130(2) · 439–495</em></span><span class="accordion-icon" aria-hidden="true">+</span></summary>
-        <div class="abstract-panel publication-abstract"><p class="abstract-label">Abstract</p><p>Earnings segregation at work is an understudied topic despite the workplace being an everyday nexus for social mixing, cohesion, contact, claims-making, and resource exchange. Using linked employer–employee administrative panel data, we estimate the changing isolation of higher earners in 12 countries. In almost all countries, top earners have become more isolated from other employees, while their exposure to bottom earners has fallen dramatically. A first exploration indicates that deindustrialization, workplace downsizing and restructuring—including layoffs, outsourcing, offshoring, and subcontracting—and digitalization contribute substantially to this trend.</p><div class="citation-actions"><a href="https://research.wu.ac.at/en/publications/the-great-separation-top-earner-segregation-at-work-in-advanced-c" target="_blank" rel="noreferrer">Open article <span aria-hidden="true">↗</span></a><button class="bibtex-button" type="button" data-bib-id="bib-separation"><span aria-hidden="true">{ }</span><span aria-live="polite">Copy BibTeX</span></button></div></div>
-      </details>
-      <details class="paper-accordion publication-accordion">
-        <summary><span class="pub-year">2023</span><span class="paper-summary-main"><strong>Within-job Gender Pay Inequality in 15 Countries</strong><em>with <a class="author-link" href="https://www.socsci.uci.edu/~penner/" target="_blank" rel="noreferrer">Andrew Penner</a> and <a class="author-link" href="https://www.nature.com/articles/s41562-022-01470-z" target="_blank" rel="noreferrer">the full author team</a> · Nature Human Behaviour · Volume 7 · 184–189</em></span><span class="accordion-icon" aria-hidden="true">+</span></summary>
-        <div class="abstract-panel publication-abstract"><p class="abstract-label">Abstract</p><p>Research on the gender pay gap has long suggested that men and women doing the same work for the same employer receive similar pay, with sorting into different jobs accounting for most of the gap. Yet data that identify comparable workers within the same employer are rare, and much of the evidence is decades old and limited to a few countries. Using recent linked employer–employee data from 15 countries, we show that sorting accounts for substantially less of gender pay differences than previously believed and that within-job pay differences remain consequential.</p><div class="citation-actions"><a href="https://www.nature.com/articles/s41562-022-01470-z" target="_blank" rel="noreferrer">Open article <span aria-hidden="true">↗</span></a><button class="bibtex-button" type="button" data-bib-id="bib-withinjob"><span aria-hidden="true">{ }</span><span aria-live="polite">Copy BibTeX</span></button></div></div>
-      </details>
-      <details class="paper-accordion publication-accordion">
-        <summary><span class="pub-year">2020</span><span class="paper-summary-main"><strong>Rising Between-workplace Inequalities in High-income Countries</strong><em>with <a class="author-link" href="https://www.umass.edu/issr/donald-tomaskovic-devey" target="_blank" rel="noreferrer">Donald Tomaskovic-Devey</a> and <a class="author-link" href="https://www.pnas.org/doi/10.1073/pnas.1918249117" target="_blank" rel="noreferrer">the full author team</a> · Proceedings of the National Academy of Sciences · Volume 117(17) · 9277–9283</em></span><span class="accordion-icon" aria-hidden="true">+</span></summary>
-        <div class="abstract-panel publication-abstract"><p class="abstract-label">Abstract</p><p>Earnings inequality has risen in many high-income countries, but the connections between that rise and workplace dynamics are less clear. We analyze more than two billion job-years nested within over 50 million workplace-years across 14 high-income countries. Although countries differ substantially in inequality levels and trends, the between-workplace share of wage inequality grows in almost every country and declines in none. Both earnings inequality and its between-workplace share are lower—and grow less strongly—where employment protections are stronger. The findings point to firm-level restructuring and widening wage differences between workplaces as central contributors to rising income inequality.</p><div class="citation-actions"><a href="https://www.pnas.org/doi/10.1073/pnas.1918249117" target="_blank" rel="noreferrer">Open article <span aria-hidden="true">↗</span></a><button class="bibtex-button" type="button" data-bib-id="bib-workplace"><span aria-hidden="true">{ }</span><span aria-live="polite">Copy BibTeX</span></button></div></div>
-      </details>
-    </div>
-  </section>
-
-  <section class="profile-section" id="profile">
-    <div class="profile-intro"><p class="eyebrow">Profile</p><h2>Experimental thinking, with a wider empirical lens.</h2><p>I am a postdoctoral researcher at Masaryk University. Before moving to Brno, I was at WU Vienna. I earned my PhD in Economics, summa cum laude, from Central European University under Botond Kőszegi.</p><div class="profile-actions">
-      <a class="button primary" href="gergely-hajdu-cv.pdf">Full curriculum vitae <span aria-hidden="true">↓</span></a>
-      <div class="profile-network">
-        <p class="profile-links-label">Academic &amp; social profiles</p>
-        <div class="profile-links" aria-label="Academic and social profiles">
-          <a class="profile-link" href="https://bsky.app/profile/gregecon.bsky.social" target="_blank" rel="noreferrer"><span class="profile-link-main"><span class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 10.8C10.91 8.69 7.95 4.75 5.2 2.81 2.57.94 1.56 1.27.9 1.57.14 1.91 0 3.08 0 3.77c0 .69.38 5.65.62 6.48.82 2.74 3.72 3.66 6.39 3.36-4.63.69-8.74 2.37-3.35 8.37 5.93 6.14 8.12-1.31 8.12-1.31.37-1.05.55-1.54.55-1.15 0-.39.18.1.55 1.15 0 0 2.2 7.45 8.13 1.31 5.39-6 1.28-7.68-3.35-8.37 2.67.3 5.57-.62 6.38-3.36.25-.83.63-5.79.63-6.48 0-.69-.14-1.86-.9-2.2-.66-.3-1.67-.62-4.3 1.24C16.05 4.75 13.09 8.69 12 10.8Z"/></svg></span><span class="profile-link-copy"><strong>Bluesky</strong><small>@gregecon.bsky.social</small></span></span><b class="profile-external" aria-hidden="true">↗</b></a>
-          <a class="profile-link" href="https://www.linkedin.com/in/gergely-hajdu-ph-d-794aa158/" target="_blank" rel="noreferrer"><span class="profile-link-main"><span class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.04c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM3.56 9h3.56v11.45H3.56V9Z"/></svg></span><span class="profile-link-copy"><strong>LinkedIn</strong><small>Professional profile</small></span></span><b class="profile-external" aria-hidden="true">↗</b></a>
-          <a class="profile-link" href="https://scholar.google.com/citations?user=vlg_14ZlwH8C&amp;hl=en" target="_blank" rel="noreferrer"><span class="profile-link-main"><span class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3 1 9l4 2.18v6L12 21l7-3.82v-6L21 10v7h2V9L12 3Zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9ZM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72Z"/></svg></span><span class="profile-link-copy"><strong>Google Scholar</strong><small>Publications &amp; citations</small></span></span><b class="profile-external" aria-hidden="true">↗</b></a>
-          <a class="profile-link" href="https://www.econ.muni.cz/en/about-us/staff/572867-gergely-istvan-hajdu" target="_blank" rel="noreferrer"><span class="profile-link-main"><span class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 2 3 6v2h2v11H3v2h18v-2h-2V8h2V6l-9-4ZM7 8h2v11H7V8Zm4 0h2v11h-2V8Zm4 0h2v11h-2V8Z"/></svg></span><span class="profile-link-copy"><strong>MUNI ECON</strong><small>University profile</small></span></span><b class="profile-external" aria-hidden="true">↗</b></a>
-        </div>
-      </div>
-    </div></div>
-    <div class="profile-facts"><div><span>2025—</span><strong>Postdoc</strong><p>Masaryk University</p></div><div><span>2019—2025</span><strong>Assistant Professor / Postdoc</strong><p>Vienna University of Economics and Business</p></div><div><span>2019</span><strong>PhD in Economics</strong><p>Central European University</p></div><div><span>Service</span><strong>Referee</strong><p>Review of Economic Studies · JEEA · Management Science</p></div></div>
-  </section>
-
-  <section class="personal-section" id="personal">
-    <div class="personal-heading"><p class="eyebrow">Beyond research</p><h2>The piano is where I keep listening, learning, and collaborating.</h2></div>
-    <div class="personal-story">
-      <p>I play the piano as a long-term hobby, moving between classical music, chamber music, swing, and funk. I am a member of Klavierfreude Wien, a community of amateur pianists, and in 2025 I organized Brno Piano Day to bring musicians together across the two cities.</p>
-      <div class="personal-links"><a href="https://www.instagram.com/klavierfreudewien/" target="_blank" rel="noreferrer">Klavierfreude Wien <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/p/DHgnB5Cs3YG/" target="_blank" rel="noreferrer">Brno Piano Day <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=Dj7FenGO95U" target="_blank" rel="noreferrer">Watch: funk <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=qK_TzXXqfYI" target="_blank" rel="noreferrer">Watch: swing <span aria-hidden="true">↗</span></a></div>
-    </div>
-    <div class="piano-mark" aria-hidden="true"><span>88</span><strong>keys</strong><i>∞</i></div>
-  </section>
-
-  <footer><div><p class="eyebrow">Let’s connect</p><h2>Ideas, seminars, collaborations.</h2></div><a class="footer-email" href="mailto:gergely.hajdu@econ.muni.cz">gergely.hajdu@econ.muni.cz <span aria-hidden="true">↗</span></a><div class="footer-bottom"><span>Gergely Hajdu · Behavioral Economist</span><span>Brno, Czechia</span></div></footer>
+  </main>
+  <footer class="site-footer">
+    <div><strong>Gergely Hajdu</strong><span>Masaryk University · Brno, Czechia</span></div>
+    <a class="footer-email" href="mailto:gergely.hajdu@econ.muni.cz">gergely.hajdu@econ.muni.cz</a>
+  </footer>
   <button class="back-to-top" type="button" aria-label="Back to top" aria-hidden="true" tabindex="-1" title="Back to top"><span aria-hidden="true">↑</span></button>
-</main>
-<script type="text/plain" id="bib-informed">@techreport{hajdu2025informed,
-  author      = {Gergely Hajdu and Balázs Krusper},
-  title       = {Informed Choice Increases Perceived Quality Gap},
-  institution = {SSRN},
-  year        = {2025},
-  type        = {SSRN Scholarly Paper},
-  doi         = {10.2139/ssrn.5609552},
-  url         = {https://ssrn.com/abstract=5609552}
-}</script>
-<script type="text/plain" id="bib-overconfidence">@techreport{hajdu2024overconfidence,
-  author      = {Gergely Hajdu and Nikola Frollová},
-  title       = {Overconfidence Due to a Self-reliance Dilemma},
-  institution = {SSRN},
-  year        = {2024},
-  type        = {SSRN Scholarly Paper},
-  doi         = {10.2139/ssrn.4793536},
-  url         = {https://ssrn.com/abstract=4793536}
-}</script>
-<script type="text/plain" id="bib-sticky">@techreport{hajdu2023sticky,
-  author      = {Gergely Hajdu and Balázs Krusper},
-  title       = {Choice-induced Sticky Learning},
-  institution = {WU Vienna University of Economics and Business},
-  year        = {2023},
-  series      = {Department of Economics Working Paper Series},
-  number      = {349},
-  doi         = {10.57938/2cacff67-0d01-4141-9930-18a5e5c492a2}
-}</script>
-<script type="text/plain" id="bib-excusing">@techreport{hajdu2024excusing,
-  author      = {Gergely Hajdu},
-  title       = {Excusing Beliefs about Third-party Success},
-  institution = {WU Vienna University of Economics and Business},
-  year        = {2024},
-  series      = {Department of Economics Working Paper Series},
-  number      = {362},
-  doi         = {10.57938/5e8e984b-2abe-4b20-a17d-e2f85f6a6020}
-}</script>
-<script type="text/plain" id="bib-finance">@article{neumann2026finance,
-  author  = {Nils Neumann and Olivier Godechot and Lasse Folke Henriksen and Are Skeie Hermansen and Feng Hou and Naomi Kodama and Zoltán Lippényi and Silvia Maja Melzer and Halil Sabanci and Max Thaning and Paula Apascaritei and Dustin Avent Holt and Nina Bandelj and István Boza and Marta M. Elvira and Gergely Hajdu and Alena Křížková and Andrew Penner and Andreja Poje Rožič and Anthony Rainey and Mirna Safi and Matthew Soener and Donald Tomaskovic-Devey},
-  title   = {Rapid Earnings Growth in Finance Concentrates Top Earnings in a Few Large Cities},
-  journal = {Nature Cities},
-  year    = {2026},
-  volume  = {3},
-  pages   = {447--457},
-  doi     = {10.1038/s44284-026-00407-1}
-}</script>
-<script type="text/plain" id="bib-waiting">@article{dezso2025waiting,
-  author  = {Linda Dezső and Gergely Hajdu and Yossef Tobol},
-  title   = {Lengthy Waiting Corrupts, Especially When Unexpected},
-  journal = {Journal of Economic Behavior &amp; Organization},
-  year    = {2025},
-  volume  = {232},
-  pages   = {106939},
-  doi     = {10.1016/j.jebo.2025.106939}
-}</script>
-<script type="text/plain" id="bib-separation">@article{godechot2024separation,
-  author  = {Olivier Godechot and Donald Tomaskovic-Devey and István Boza and Lasse Folke Henriksen and Are Skeie Hermansen and Feng Hou and Jiwook Jung and Naomi Kodama and Alena Křížková and Zoltán Lippényi and Silvia Maja Melzer and Eunmi Mun and Halil Sabanci and Max Thaning and Dustin Avent-Holt and Nina Bandelj and Paula Apascaritei and Alexis Baudour and David Cort and Marta M. Elvira and Gergely Hajdu and Aleksandra Kanjuo-Mrčela and Joseph King and Andrew Penner and Trond Petersen and Andreja Poje and William Rainey and Mirna Safi and Matthew Soener},
-  title   = {The Great Separation: Top Earner Segregation at Work in Advanced Capitalist Economies},
-  journal = {American Journal of Sociology},
-  year    = {2024},
-  volume  = {130},
-  number  = {2},
-  pages   = {439--495},
-  doi     = {10.1086/731603}
-}</script>
-<script type="text/plain" id="bib-withinjob">@article{penner2023withinjob,
-  author  = {Andrew M. Penner and Trond Petersen and Are Skeie Hermansen and Anthony Rainey and István Boza and Marta M. Elvira and Olivier Godechot and Martin Hällsten and Lasse Folke Henriksen and Feng Hou and Aleksandra Kanjuo Mrčela and Joe King and Naomi Kodama and Tali Kristal and Alena Křížková and Zoltán Lippényi and Silvia Maja Melzer and Eunmi Mun and Paula Apascaritei and Dustin Avent-Holt and Nina Bandelj and Gergely Hajdu and Jiwook Jung and Andreja Poje and Halil Sabanci and Mirna Safi and Matthew Soener and Donald Tomaskovic-Devey and Zaibu Tufail},
-  title   = {Within-job Gender Pay Inequality in 15 Countries},
-  journal = {Nature Human Behaviour},
-  year    = {2023},
-  volume  = {7},
-  pages   = {184--189},
-  doi     = {10.1038/s41562-022-01470-z}
-}</script>
-<script type="text/plain" id="bib-workplace">@article{tomaskovicdevey2020workplace,
-  author  = {Donald Tomaskovic-Devey and Anthony Rainey and Dustin Avent-Holt and Nina Bandelj and István Boza and David Cort and Olivier Godechot and Gergely Hajdu and Martin Hällsten and Lasse Folke Henriksen and Are Skeie Hermansen and Feng Hou and Jiwook Jung and Aleksandra Kanjuo-Mrčela and Joseph King and Naomi Kodama and Tali Kristal and Alena Křížková and Zoltán Lippényi and Silvia Maja Melzer and Eunmi Mun and Andrew Penner and Trond Petersen and Andreja Poje and Mirna Safi and Max Thaning and Zaibu Tufail},
-  title   = {Rising Between-workplace Inequalities in High-income Countries},
-  journal = {Proceedings of the National Academy of Sciences},
-  year    = {2020},
-  volume  = {117},
-  number  = {17},
-  pages   = {9277--9283},
-  doi     = {10.1073/pnas.1918249117}
-}</script>
-<script>
-  const backToTop = document.querySelector(".back-to-top");
-  const updateBackToTop = () => {
-    const visible = window.scrollY > 500;
-    backToTop.classList.toggle("visible", visible);
-    backToTop.setAttribute("aria-hidden", String(!visible));
-    backToTop.tabIndex = visible ? 0 : -1;
-  };
-  window.addEventListener("scroll", updateBackToTop, { passive: true });
-  updateBackToTop();
-  backToTop.addEventListener("click", () => {
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
-  });
-
-  const pronounceName = document.querySelector(".pronounce-name");
-  const pronounceLabel = pronounceName.querySelector(".pronounce-label");
-  if (!("speechSynthesis" in window)) {
-    pronounceName.disabled = true;
-    pronounceName.title = "Audio pronunciation is not supported in this browser";
-  } else {
-    pronounceName.addEventListener("click", () => {
-      window.speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance("Gergely");
-      utterance.lang = pronounceName.dataset.lang;
-      utterance.rate = 0.82;
-      const hungarianVoice = window.speechSynthesis.getVoices().find((voice) =>
-        /^hu(?:-|_)/i.test(voice.lang)
-      );
-      if (hungarianVoice) utterance.voice = hungarianVoice;
-      const resetLabel = () => { pronounceLabel.textContent = "Hear name"; };
-      utterance.addEventListener("end", resetLabel, { once: true });
-      utterance.addEventListener("error", resetLabel, { once: true });
-      pronounceLabel.textContent = "Playing";
-      window.speechSynthesis.speak(utterance);
-    });
-  }
-
-  const workCards = document.querySelectorAll(".work-card");
-  const cardTurnDuration = 2000;
-  workCards.forEach((card) => {
-    const front = card.querySelector(".work-card-front");
-    const back = card.querySelector(".work-card-back");
-    const toggles = card.querySelectorAll(".flip-card-toggle");
-
-    let turnTimer;
-    const setFlipped = (flipped, moveFocus = false) => {
-      window.clearTimeout(turnTimer);
-      card.classList.add("is-turning");
-      card.classList.toggle("is-flipped", flipped);
-      turnTimer = window.setTimeout(
-        () => card.classList.remove("is-turning"),
-        cardTurnDuration + 30
-      );
-      card.dataset.flipped = String(flipped);
-      front.setAttribute("aria-hidden", String(flipped));
-      back.setAttribute("aria-hidden", String(!flipped));
-      front.toggleAttribute("inert", flipped);
-      back.toggleAttribute("inert", !flipped);
-      toggles.forEach((toggle) => toggle.setAttribute("aria-expanded", String(flipped)));
-
-      if (moveFocus) {
-        const destination = (flipped ? back : front).querySelector(".flip-card-toggle");
-        window.setTimeout(() => destination.focus(), cardTurnDuration + 30);
-      }
-    };
-
-    card.dataset.flipped = "false";
-    front.setAttribute("aria-hidden", "false");
-    back.setAttribute("aria-hidden", "true");
-    front.removeAttribute("inert");
-    back.setAttribute("inert", "");
-    card.addEventListener("click", (event) => {
-      if (event.target.closest("a")) return;
-      const toggle = event.target.closest(".flip-card-toggle");
-      const flipped = card.classList.contains("is-flipped");
-      setFlipped(!flipped, Boolean(toggle));
-    });
-  });
-
-  const copyEmail = document.querySelector(".copy-email");
-  copyEmail.addEventListener("click", async () => {
-    const email = "gergely.hajdu@econ.muni.cz";
-    try {
-      await navigator.clipboard.writeText(email);
-    } catch {
-      const area = document.createElement("textarea");
-      area.value = email;
-      area.style.position = "fixed";
-      area.style.opacity = "0";
-      document.body.appendChild(area);
-      area.select();
-      document.execCommand("copy");
-      area.remove();
-    }
-    const label = copyEmail.lastElementChild;
-    label.textContent = "Copied";
-    window.setTimeout(() => { label.textContent = "Copy email"; }, 1800);
-  });
-
-  document.addEventListener("click", async (event) => {
-    const button = event.target.closest("[data-bib-id]");
-    if (!button) return;
-    const source = document.getElementById(button.dataset.bibId);
-    if (!source) return;
-    const citation = source.textContent.replaceAll("&amp;", "&").trim();
-    try {
-      await navigator.clipboard.writeText(citation);
-    } catch {
-      const area = document.createElement("textarea");
-      area.value = citation;
-      area.style.position = "fixed";
-      area.style.opacity = "0";
-      document.body.appendChild(area);
-      area.select();
-      document.execCommand("copy");
-      area.remove();
-    }
-    const label = button.lastElementChild;
-    label.textContent = "Copied";
-    window.setTimeout(() => { label.textContent = "Copy BibTeX"; }, 1800);
-  });
-</script>
 </body>
 </html>
