@@ -3,11 +3,11 @@ document.documentElement.classList.add("js");
 if (document.body.dataset.page === "home") {
   // Route bookmarks from the former single-page site to their new pages.
   const legacyPages = new Map([
-    ["#publications", "publications.html"],
-    ["#papers", "working-papers.html"],
-    ["#research", "research.html#research"],
-    ["#profile", "profile.html"],
-    ["#personal", "personal.html"],
+    ["#publications", "publications.html?layout=2"],
+    ["#papers", "working-papers.html?layout=2"],
+    ["#research", "research.html?layout=2#research"],
+    ["#profile", "profile.html?layout=2"],
+    ["#personal", "personal.html?layout=2"],
   ]);
   const destination = legacyPages.get(window.location.hash);
   if (destination) window.location.replace(destination);
