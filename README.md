@@ -11,4 +11,4 @@ This folder is ready for GitHub Pages and contains no build step or framework.
 
 GitHub will show the public URL after deployment finishes.
 
-Edit `index.html` for the homepage and the individual HTML pages for the full paper lists, research projects, profile, and personal content. All pages share `style.css` and `site.js`. Keep the current filenames when replacing the portrait or CV.
+Edit `index.html` for the homepage and the individual HTML pages for the full paper lists, research projects, profile, and personal content. All pages share `assets/site-v2.css` and `site.js`. Keep the current filenames when replacing the portrait or CV.
